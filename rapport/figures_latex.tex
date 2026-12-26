@@ -1,0 +1,245 @@
+% Charger graphicx et compiler depuis la racine du projet.
+% Utiliser la commande input avec rapport/figures_latex.tex.
+% Définir la commande annexeVigie avant cet ajout pour afficher aussi les annexes.
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/01_Interfaces/01_tableau_de_bord.png}
+  \caption{Supervision des trois dossiers}
+  \label{fig:vigie-01}
+\end{figure}
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/01_Interfaces/02_infrastructure_initiale.png}
+  \caption{Dépendances de l’infrastructure initiale}
+  \label{fig:vigie-02}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/01_Interfaces/03_configuration.png}
+  \caption{Paramétrage d’un lot}
+  \label{fig:vigie-03}
+\end{figure}
+\fi
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/01_Interfaces/04_liste_scenarios.png}
+  \caption{Scénarios de vérification}
+  \label{fig:vigie-04}
+\end{figure}
+\fi
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/02_Saturation_disque/05_disque_avant.png}
+  \caption{Occupation du disque avant correction}
+  \label{fig:vigie-05}
+\end{figure}
+\fi
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/02_Saturation_disque/06_detection_saturation.png}
+  \caption{Détection de la saturation}
+  \label{fig:vigie-06}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/02_Saturation_disque/07_calcul_et_choix_action.png}
+  \caption{Comparaison des corrections D1 et D2}
+  \label{fig:vigie-07}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/02_Saturation_disque/08_disque_apres_nettoyage.png}
+  \caption{Contrôle après nettoyage}
+  \label{fig:vigie-08}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/02_Saturation_disque/09_disque_apres_extension.png}
+  \caption{Contrôle après extension}
+  \label{fig:vigie-09}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/03_Panne_serveur/10_serveur_avant_panne.png}
+  \caption{Serveur A en régime nominal}
+  \label{fig:vigie-10}
+\end{figure}
+\fi
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/03_Panne_serveur/11_serveur_indisponible.png}
+  \caption{Indisponibilité des services dépendants}
+  \label{fig:vigie-11}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/03_Panne_serveur/12_detection_cause_commune.png}
+  \caption{Identification de la cause commune}
+  \label{fig:vigie-12}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/03_Panne_serveur/13_demande_autorisation.png}
+  \caption{Demande d’accord pour la bascule}
+  \label{fig:vigie-13}
+\end{figure}
+\fi
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/03_Panne_serveur/14_basculement_serveur_B.png}
+  \caption{Réservation des ressources pour S1}
+  \label{fig:vigie-14}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/03_Panne_serveur/15_services_retablis.png}
+  \caption{Vérification des services après bascule}
+  \label{fig:vigie-15}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/04_Connexions_suspectes/16_detection_connexions.png}
+  \caption{Détection des échecs de connexion}
+  \label{fig:vigie-16}
+\end{figure}
+\fi
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/04_Connexions_suspectes/17_decision_blocage.png}
+  \caption{Choix du blocage temporaire}
+  \label{fig:vigie-17}
+\end{figure}
+\fi
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/04_Connexions_suspectes/18_compte_bloque.png}
+  \caption{Vérification de la durée du blocage}
+  \label{fig:vigie-18}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/04_Connexions_suspectes/19_revocation_sessions.png}
+  \caption{Révocation et blocage d’un compte privilégié}
+  \label{fig:vigie-19}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/05_Incidents_simultanes/20_trois_incidents.png}
+  \caption{Trois incidents indépendants à la même date}
+  \label{fig:vigie-20}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/05_Incidents_simultanes/21_priorisation.png}
+  \caption{Classement du lot SC06}
+  \label{fig:vigie-21}
+\end{figure}
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/05_Incidents_simultanes/22_execution_parallele.png}
+  \caption{Exécution parallèle de S2 et C1}
+  \label{fig:vigie-22}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/05_Incidents_simultanes/23_attente_disque.png}
+  \caption{Attente du disque pendant le redémarrage}
+  \label{fig:vigie-23}
+\end{figure}
+\fi
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/05_Incidents_simultanes/24_resolution_complete.png}
+  \caption{Dernière preuve dans SC06}
+  \label{fig:vigie-24}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/05_Incidents_simultanes/25_delai_moyen_85_secondes.png}
+  \caption{Délai moyen de résolution de SC06}
+  \label{fig:vigie-25}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/06_Validation/26_historique.png}
+  \caption{Historique des dossiers résolus}
+  \label{fig:vigie-26}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/06_Validation/27_escalade_technicien.png}
+  \caption{Escalade après deux contrôles négatifs}
+  \label{fig:vigie-27}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/06_Validation/28_resultats_tests.png}
+  \caption{Vérification des exigences fonctionnelles}
+  \label{fig:vigie-28}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/07_Resultats_experimentaux/29_comparaison_politiques.png}
+  \caption{Comparaison des neuf configurations}
+  \label{fig:vigie-29}
+\end{figure}
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/07_Resultats_experimentaux/30_delai_resolution.png}
+  \caption{Durée des incidents résolus}
+  \label{fig:vigie-30}
+\end{figure}
+\fi
+\ifdefined\annexeVigie
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/07_Resultats_experimentaux/31_taux_resolution_automatique.png}
+  \caption{Part des résolutions automatiques}
+  \label{fig:vigie-31}
+\end{figure}
+\fi
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/07_Resultats_experimentaux/32_taux_escalade.png}
+  \caption{Fréquence des escalades}
+  \label{fig:vigie-32}
+\end{figure}
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/07_Resultats_experimentaux/33_analyse_sensibilite.png}
+  \caption{Sensibilité aux seuils et aux délais de file}
+  \label{fig:vigie-33}
+\end{figure}
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{captures_rapport/07_Resultats_experimentaux/34_resultats_statistiques.png}
+  \caption{Écarts appariés et incertitude}
+  \label{fig:vigie-34}
+\end{figure}

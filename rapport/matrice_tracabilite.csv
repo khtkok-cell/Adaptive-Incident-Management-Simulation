@@ -1,0 +1,32 @@
+﻿ID;Exigence;Module;Test;Verdict;Figures;Justificatif ou limite
+EF01;Validation des entrées;engine.observe;T01;Réussi;;6 rejets motivés, lot valide accepté
+EF02;Détection aux bornes;engine.observe;T02;Réussi;06,16;89,9–100 %, 4/5/10 échecs et 120/121 s vérifiés
+EF03;Corrélation des symptômes;engine.dispatch;T03;Réussi;12;SC05 groupé, deux pannes séparées, présomption sans action
+EF04;Déduplication des événements;engine.observe;T04;Réussi;;Un seul effet, deux doublons tracés et récidive distincte
+EF05;Priorité initiale et courante;engine.classify;T05;Réussi;21;9 cases, départage, aggravation et SC10 vérifiés
+EF06;Admissibilité;rules.choose;T06;Réussi;07;D2 sous A, D1 sous F, S1 exclue avec une unité
+EF07;Choix et motifs;rules.choose;T06;Réussi;07;D2 sous A, D1 sous F, S1 exclue avec une unité
+EF08;Règles versionnées;engine.rule + database;T07;Réussi;03;Refus, silence, caducité et rôle contrôlés
+EF09;Accords valides;engine.answer + main;T07;Réussi;13,17;Refus, silence, caducité et rôle contrôlés
+EF10;Classement sans préemption;engine.dispatch;T05;Réussi;21;9 cases, départage, aggravation et SC10 vérifiés
+EF11;Réservation atomique;rules.locks + engine;T08;Réussi;22;Deux actions parallèles, retour tardif ignoré
+EF12;Unicité de tentative;engine.finish;T04;Réussi;28;Un seul effet, deux doublons tracés et récidive distincte
+EF13;Effets fictifs;engine.effect;T09;Réussi;14;Faux succès et contrôle impossible rejetés
+EF14;Vérification indépendante;rules.verify;T09;Réussi;15,18;Faux succès et contrôle impossible rejetés
+EF15;Deux stratégies au plus;engine.finish;T10;Réussi;27;D1 puis D2, C1 puis C2 et S1 puis S2 contrôlés
+EF16;Libération des verrous;engine.finish;T08;Réussi;25;Deux actions parallèles, retour tardif ignoré
+EF17;Dossier persistant;database.save;T11;Réussi;27;Escalade persistée, contrôle et rôle vérifiés
+EF18;Correction humaine;engine.repair + main;T11;Réussi;28;Escalade persistée, contrôle et rôle vérifiés
+EF19;États et délais;engine.move;T12;Réussi;27;Clôture directe refusée, bornes 120 et 300 s vérifiées
+EF20;Supervision filtrable;frontend/app.js;T13;Réussi;26;Filtre P1, versions, journal et preuves retrouvés
+EF21;Persistance;database;T13;Réussi;26;Filtre P1, versions, journal et preuves retrouvés
+EF22;Indicateurs et CSV;experiments;T14;Réussi;29;200 lots appariés reproduits, SC06 à 85 s
+EF23;Rejeu;experiments + scenarios;T14;Réussi;25,34;200 lots appariés reproduits, SC06 à 85 s
+ENF01;Temps de décision;engine + rules;test_performance;Partiel;;30 mesures après préchauffage sur 100 dossiers. Matériel de référence 4 cœurs et 8 Go non imposé.
+ENF02;Clôture probante;rules.verify;T09 + audit;Vérifié;15,27;Journal et campagne complète
+ENF03;Traçabilité;engine.record + database;T13 + audit;Vérifié;26;Heure, auteur et version dans le journal
+ENF04;Concurrence sûre;engine.audit;T04 T07 T08 + audit;Vérifié;22;Compteurs de sûreté de la campagne
+ENF05;Reproductibilité;experiments;T14;Vérifié;25;E02 et SC06
+ENF06;Rôles locaux;main + database;T07 T11 + revue;Vérifié;13;Contrôle serveur et réparation, aucune commande sur les ressources réelles
+ENF07;Ergonomie;frontend;Playwright;Partiel;01,25;Affichage automatisé à 1366 × 768. Deux testeurs chronométrés requis.
+ENF08;Testabilité et versions;tests + README;Pytest + Playwright;Partiel;28;Modules principaux couverts, pas de test isolé pour chaque utilitaire documentaire.

@@ -1,0 +1,15 @@
+﻿test;exigences;attendu;obtenu;statut;ecart
+T01;EF01;Rejeter les entrées invalides;6 rejets motivés, lot valide accepté;Réussi;
+T02;EF02;Respecter les bornes et isoler les comptes;89,9–100 %, 4/5/10 échecs et 120/121 s vérifiés;Réussi;
+T03;EF03;Corréler uniquement sur preuve;SC05 groupé, deux pannes séparées, présomption sans action;Réussi;
+T04;EF04, EF12;Ignorer les deux doublons;Un seul effet, deux doublons tracés et récidive distincte;Réussi;
+T05;EF05, EF10;Classer sans préemption;9 cases, départage, aggravation et SC10 vérifiés;Réussi;
+T06;EF06, EF07;Exclure les solutions insuffisantes;D2 sous A, D1 sous F, S1 exclue avec une unité;Réussi;
+T07;EF08, EF09;Interdire les actions sans accord valide;Refus, silence, caducité et rôle contrôlés;Réussi;
+T08;EF11, EF16;Réserver puis libérer sans conflit;Deux actions parallèles, retour tardif ignoré;Réussi;
+T09;EF13, EF14;Exiger une preuve indépendante;Faux succès et contrôle impossible rejetés;Réussi;
+T10;EF15;Limiter à deux stratégies distinctes;D1 puis D2, C1 puis C2 et S1 puis S2 contrôlés;Réussi;
+T11;EF17, EF18;Tracer et vérifier la réparation humaine;Escalade persistée, contrôle et rôle vérifiés;Réussi;
+T12;EF19;Bloquer les transitions interdites;Clôture directe refusée, bornes 120 et 300 s vérifiées;Réussi;
+T13;EF20, EF21;Retrouver le dossier après réouverture;Filtre P1, versions, journal et preuves retrouvés;Réussi;
+T14;EF22, EF23;Rejouer E02 et SC06 à graine fixe;200 lots appariés reproduits, SC06 à 85 s;Réussi;

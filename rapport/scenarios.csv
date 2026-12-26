@@ -1,0 +1,19 @@
+﻿ID;Description;Conditions;Attendu;Observé;Conformité
+SC01;Nettoyage planifiable;184 / 200 Go · 16 Go récupérables;P3 · D1 puis 84 %;P3 · D1 · 30 s / DA · 84 %;True
+SC02;Reprise après échec;192 / 200 Go · D1 sans effet;D1 puis D2 · 80 %;P2 · D1 → D2 · 90 s / DA · 80 %;True
+SC03;Connexions suspectes;5 échecs en 100 s · sans session;C1 avec accord · blocage 300 s;P2 · C1 · 40 s;True
+SC04;Événement inconnu;Alerte hors catalogue sur A;Escalade sans action;P2 · Sans action · escalade · ouvert;True
+SC05;Cause commune;A arrêté · B disponible, 2 unités;Un parent P1 · S1 · trois services rétablis;P1 · S1 · 70 s;True
+SC06;Incidents simultanés;A arrêté · B à 1 unité · DA à 96 % · 5 échecs;S2 et C1 en parallèle, puis D1 · 85 s;P2 · D1 · 130 s / P1 · S2 · 100 s / P2 · C1 · 25 s / DA · 88 % / Moyenne · 85 s;True
+SC07;Secours insuffisant;A arrêté · B à 1 unité;S2 autorisé · A actif;P1 · S2 · 120 s;True
+SC08;Faux succès;D1 sans effet · D2 en échec;Deux preuves négatives · escalade;P2 · D1 → D2 → HD · escalade · 330 s / DA · 85 %;True
+SC09;Accord caduc;Disque B occupé · retrait de S1 à 15 s;Accord invalidé · S2 après nouvel accord;P2 · D1 · 30 s / P1 · S2 · 135 s / DA · 65 % / Moyenne · 82.5 s;True
+SC10;Arrivée prioritaire;Deux D1 en cours · P1 à 5 s;Sans interruption · C2 dès 30 s;P2 · D1 · 30 s / P2 · D1 · 30 s / P1 · C2 · 50 s / DA · 88 % / Moyenne · 35 s;True
+SC11;Compte privilégié;10 échecs · session active;P1 · C2 · aucune session;P1 · C2 · 50 s;True
+EX01;Nettoyage insuffisant;192 / 200 Go · 8 Go récupérables;D2 · 80 %;P2 · D2 · 60 s / DA · 80 %;True
+EX02;Nettoyage suffisant;192 / 200 Go · 16 Go récupérables;D1 · 88 %;P2 · D1 · 30 s / DA · 88 %;True
+EX03;Refus explicite;5 échecs · refus à 30 s;Escalade sans exécution;P2 · Sans action · escalade · ouvert;True
+EX04;Silence administratif;5 échecs · aucune réponse;Escalade à 300 s;P2 · Sans action · escalade · ouvert;True
+EX05;Règles inactives;Disque à 96 % · D1 et D2 inactives;Escalade sans tentative automatique;P2 · HD · escalade · 240 s / DA · 85 %;True
+EX06;État nominal;Serveurs actifs · disques sous 90 %;Aucun incident;Aucun incident;True
+EX07;Session ordinaire;5 échecs · une session;C2 puis zéro session;P2 · C2 · 50 s;True

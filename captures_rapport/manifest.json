@@ -1,0 +1,780 @@
+[
+  {
+    "n": 1,
+    "file": "captures_rapport/01_Interfaces/01_tableau_de_bord.png",
+    "hash": "907fc09e3540b5a65f35a351756d044262cc26e7544042ce1d705683959f8e86",
+    "state": {
+      "key": "SC06",
+      "time": 15,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          3,
+          "D1",
+          null,
+          ""
+        ],
+        [
+          "A",
+          4,
+          "S2",
+          null,
+          ""
+        ],
+        [
+          "U01",
+          4,
+          "C1",
+          null,
+          ""
+        ]
+      ],
+      "page": 0,
+      "pane": 0
+    }
+  },
+  {
+    "n": 2,
+    "file": "captures_rapport/01_Interfaces/02_infrastructure_initiale.png",
+    "hash": "76d47ebe10b64d348425f5cb648842d8c9455d3407251ac919ac111ae5b1fb92",
+    "state": {
+      "key": "EX06",
+      "time": 0,
+      "host": "A",
+      "inc": [],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 3,
+    "file": "captures_rapport/01_Interfaces/03_configuration.png",
+    "hash": "18a089e5fc73b3eed7e2f87ef9fc0cb830741eb25cc587c00cb5b80c1bd7d60c",
+    "state": {
+      "key": "EX06",
+      "time": 0,
+      "host": "A",
+      "inc": [],
+      "page": 1,
+      "pane": 1
+    }
+  },
+  {
+    "n": 4,
+    "file": "captures_rapport/01_Interfaces/04_liste_scenarios.png",
+    "hash": "8c611e5e17e710da0751cf28488715bf691ea6423590a349706f351f09cc5924",
+    "state": {
+      "key": "EX06",
+      "time": 0,
+      "host": "A",
+      "inc": [],
+      "page": 3,
+      "pane": 1
+    }
+  },
+  {
+    "n": 5,
+    "file": "captures_rapport/02_Saturation_disque/05_disque_avant.png",
+    "hash": "2631d4feb84220604f03c6f0c66d37355e1a5c83fdb78b3eb63b3e90d4c54e46",
+    "state": {
+      "key": "EX01",
+      "time": 0,
+      "host": "A",
+      "inc": [],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 6,
+    "file": "captures_rapport/02_Saturation_disque/06_detection_saturation.png",
+    "hash": "bb04522644be851fa425319811360de6981d47017ddb22c0882f473ee8f7ede2",
+    "state": {
+      "key": "EX01",
+      "time": 0,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          0,
+          "",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 7,
+    "file": "captures_rapport/02_Saturation_disque/07_calcul_et_choix_action.png",
+    "hash": "6c075895f875962f8cd61a2bdb359546a2ef8a170cc66d309e3c23818462a71d",
+    "state": {
+      "key": "EX01",
+      "time": 0,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          4,
+          "D2",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 0
+    }
+  },
+  {
+    "n": 8,
+    "file": "captures_rapport/02_Saturation_disque/08_disque_apres_nettoyage.png",
+    "hash": "6f5e39ccfeaae3486808d5cfd40d5322474c876df7740abad495f6cdd60410b6",
+    "state": {
+      "key": "EX02",
+      "time": 30,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          8,
+          "D1",
+          30,
+          "176 Go sur 200 Go · 88.00 %"
+        ]
+      ],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 9,
+    "file": "captures_rapport/02_Saturation_disque/09_disque_apres_extension.png",
+    "hash": "000b6b745704a1e642401f07b3c88ae16115328e56f5d34967467d7d271a0117",
+    "state": {
+      "key": "EX01",
+      "time": 60,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          8,
+          "D2",
+          60,
+          "192 Go sur 240 Go · 80.00 %"
+        ]
+      ],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 10,
+    "file": "captures_rapport/03_Panne_serveur/10_serveur_avant_panne.png",
+    "hash": "ab3cdbeac1c1dda48f88c768fcc1c47fbfddc9a53b5867e163605918527ca094",
+    "state": {
+      "key": "EX06",
+      "time": 0,
+      "host": "A",
+      "inc": [],
+      "page": 0,
+      "pane": 0
+    }
+  },
+  {
+    "n": 11,
+    "file": "captures_rapport/03_Panne_serveur/11_serveur_indisponible.png",
+    "hash": "24ee4ec5cf5ed07b1b80e0d52791eb8a2bd3ee08a5bc7a5fd09005c920faac60",
+    "state": {
+      "key": "SC05",
+      "time": 0,
+      "host": "A",
+      "inc": [],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 12,
+    "file": "captures_rapport/03_Panne_serveur/12_detection_cause_commune.png",
+    "hash": "ae0f343eb89597115921189e302548e695cc830fc862360b512995afe721f3fd",
+    "state": {
+      "key": "SC05",
+      "time": 0,
+      "host": "A",
+      "inc": [
+        [
+          "A",
+          0,
+          "",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 13,
+    "file": "captures_rapport/03_Panne_serveur/13_demande_autorisation.png",
+    "hash": "1261177840b497cfa1aaa51041d132446e85d0c42e3746388c89b6e08fb96976",
+    "state": {
+      "key": "SC05",
+      "time": 0,
+      "host": "A",
+      "inc": [
+        [
+          "A",
+          2,
+          "S1",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 0
+    }
+  },
+  {
+    "n": 14,
+    "file": "captures_rapport/03_Panne_serveur/14_basculement_serveur_B.png",
+    "hash": "ca4c769d24483ca2679b27a94237ae1326e19b6578281776438e8de99d0af005",
+    "state": {
+      "key": "SC05",
+      "time": 30,
+      "host": "A",
+      "inc": [
+        [
+          "A",
+          4,
+          "S1",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 15,
+    "file": "captures_rapport/03_Panne_serveur/15_services_retablis.png",
+    "hash": "2f463ec4daab777755d74d7cf405e697a4605de1399467f7b7e8ae5ed811d36c",
+    "state": {
+      "key": "SC05",
+      "time": 70,
+      "host": "B",
+      "inc": [
+        [
+          "A",
+          8,
+          "S1",
+          70,
+          "Base sur B · Base OK · Portail OK · Notes OK"
+        ]
+      ],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 16,
+    "file": "captures_rapport/04_Connexions_suspectes/16_detection_connexions.png",
+    "hash": "0a0956e194d07f6551028ef7c73bfb41b0be30cff7670f1318523496070ad7d6",
+    "state": {
+      "key": "SC03",
+      "time": 0,
+      "host": "A",
+      "inc": [
+        [
+          "U01",
+          0,
+          "",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 3
+    }
+  },
+  {
+    "n": 17,
+    "file": "captures_rapport/04_Connexions_suspectes/17_decision_blocage.png",
+    "hash": "792b812cefd0fb58f244b3bc122b5e111a7d42d56e8de60ad19f226a4fe57a07",
+    "state": {
+      "key": "SC03",
+      "time": 0,
+      "host": "A",
+      "inc": [
+        [
+          "U01",
+          2,
+          "C1",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 0
+    }
+  },
+  {
+    "n": 18,
+    "file": "captures_rapport/04_Connexions_suspectes/18_compte_bloque.png",
+    "hash": "7156b00c88ab3f71cba76a5eda37c6e5a3c57c39337c6d013a151388df8935f0",
+    "state": {
+      "key": "SC03",
+      "time": 40,
+      "host": "A",
+      "inc": [
+        [
+          "U01",
+          8,
+          "C1",
+          40,
+          "Sessions actives · 0 | Blocage jusqu’à t = 340 s"
+        ]
+      ],
+      "page": 2,
+      "pane": 0
+    }
+  },
+  {
+    "n": 19,
+    "file": "captures_rapport/04_Connexions_suspectes/19_revocation_sessions.png",
+    "hash": "517ae0f7e8c4628646b19c14715044cd5c787b1e6a79a7d5041b28f408abaa7c",
+    "state": {
+      "key": "SC11",
+      "time": 50,
+      "host": "A",
+      "inc": [
+        [
+          "U01",
+          8,
+          "C2",
+          50,
+          "Sessions actives · 0 | Blocage jusqu’à t = 350 s"
+        ]
+      ],
+      "page": 2,
+      "pane": 0
+    }
+  },
+  {
+    "n": 20,
+    "file": "captures_rapport/05_Incidents_simultanes/20_trois_incidents.png",
+    "hash": "4a0f3e82bae4422566738f25a1fd1909956dcadcb7ad772c19688c021857ac57",
+    "state": {
+      "key": "SC06",
+      "time": 0,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          0,
+          "",
+          null,
+          ""
+        ],
+        [
+          "A",
+          0,
+          "",
+          null,
+          ""
+        ],
+        [
+          "U01",
+          0,
+          "",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 0
+    }
+  },
+  {
+    "n": 21,
+    "file": "captures_rapport/05_Incidents_simultanes/21_priorisation.png",
+    "hash": "2bb78f715cf64e14a7d9b124f059eb37770d44686e1671ee3f4106ef7497d56a",
+    "state": {
+      "key": "SC06",
+      "time": 0,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          3,
+          "D1",
+          null,
+          ""
+        ],
+        [
+          "A",
+          2,
+          "S2",
+          null,
+          ""
+        ],
+        [
+          "U01",
+          2,
+          "C1",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 0
+    }
+  },
+  {
+    "n": 22,
+    "file": "captures_rapport/05_Incidents_simultanes/22_execution_parallele.png",
+    "hash": "7e244a5230cff82177feb4cf4445ab771cbefebaeb380d162d0af581b2408acf",
+    "state": {
+      "key": "SC06",
+      "time": 15,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          3,
+          "D1",
+          null,
+          ""
+        ],
+        [
+          "A",
+          4,
+          "S2",
+          null,
+          ""
+        ],
+        [
+          "U01",
+          4,
+          "C1",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 2
+    }
+  },
+  {
+    "n": 23,
+    "file": "captures_rapport/05_Incidents_simultanes/23_attente_disque.png",
+    "hash": "28130e90b232ca86c5e7eb704f2c538a9293d6488498f3a29130d17f98ad18b6",
+    "state": {
+      "key": "SC06",
+      "time": 25,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          3,
+          "D1",
+          null,
+          ""
+        ],
+        [
+          "A",
+          4,
+          "S2",
+          null,
+          ""
+        ],
+        [
+          "U01",
+          8,
+          "C1",
+          25,
+          "Sessions actives · 0 | Blocage jusqu’à t = 325 s"
+        ]
+      ],
+      "page": 2,
+      "pane": 0
+    }
+  },
+  {
+    "n": 24,
+    "file": "captures_rapport/05_Incidents_simultanes/24_resolution_complete.png",
+    "hash": "23088dc336c4a81ae1ffd64cc7a6ed7e5ff31bb0e3eb3d4c62e870956d5ad8a8",
+    "state": {
+      "key": "SC06",
+      "time": 130,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          8,
+          "D1",
+          130,
+          "176 Go sur 200 Go · 88.00 %"
+        ],
+        [
+          "A",
+          8,
+          "S2",
+          100,
+          "Base sur A · Base OK · Portail OK · Notes OK"
+        ],
+        [
+          "U01",
+          8,
+          "C1",
+          25,
+          "Sessions actives · 0 | Blocage jusqu’à t = 325 s"
+        ]
+      ],
+      "page": 2,
+      "pane": 1
+    }
+  },
+  {
+    "n": 25,
+    "file": "captures_rapport/05_Incidents_simultanes/25_delai_moyen_85_secondes.png",
+    "hash": "4745b6636e904e651ca7428152e77b9c565aff5dac5fb7744b27ef23483aee54",
+    "state": {
+      "key": "SC06",
+      "time": 130,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          8,
+          "D1",
+          130,
+          "176 Go sur 200 Go · 88.00 %"
+        ],
+        [
+          "A",
+          8,
+          "S2",
+          100,
+          "Base sur A · Base OK · Portail OK · Notes OK"
+        ],
+        [
+          "U01",
+          8,
+          "C1",
+          25,
+          "Sessions actives · 0 | Blocage jusqu’à t = 325 s"
+        ]
+      ],
+      "page": 2,
+      "pane": 4
+    }
+  },
+  {
+    "n": 26,
+    "file": "captures_rapport/06_Validation/26_historique.png",
+    "hash": "662d49867411b0660f39f253ae8fd4894a8b02ecfbdcbd4ea934ee42a666fef5",
+    "state": {
+      "key": "SC06",
+      "time": 130,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          8,
+          "D1",
+          130,
+          "176 Go sur 200 Go · 88.00 %"
+        ],
+        [
+          "A",
+          8,
+          "S2",
+          100,
+          "Base sur A · Base OK · Portail OK · Notes OK"
+        ],
+        [
+          "U01",
+          8,
+          "C1",
+          25,
+          "Sessions actives · 0 | Blocage jusqu’à t = 325 s"
+        ]
+      ],
+      "page": 4,
+      "pane": 4
+    }
+  },
+  {
+    "n": 27,
+    "file": "captures_rapport/06_Validation/27_escalade_technicien.png",
+    "hash": "afb9f85b569552746aead589e85a81edae3bf363ec2ac45476ce40d5844ef350",
+    "state": {
+      "key": "SC08",
+      "time": 90,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          7,
+          "D2",
+          null,
+          ""
+        ]
+      ],
+      "page": 2,
+      "pane": 0
+    }
+  },
+  {
+    "n": 28,
+    "file": "captures_rapport/06_Validation/28_resultats_tests.png",
+    "hash": "647703c837648804046c180fdc4d1d76f3d6cb29a27ec8890862a0c365f08133",
+    "state": {
+      "key": "SC08",
+      "time": 90,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          7,
+          "D2",
+          null,
+          ""
+        ]
+      ],
+      "page": 6,
+      "pane": 0
+    }
+  },
+  {
+    "n": 29,
+    "file": "captures_rapport/07_Resultats_experimentaux/29_comparaison_politiques.png",
+    "hash": "03cebe4174dfd783723d5bf77325211a9eed75861dfb1fd2aa693312f9b74ec8",
+    "state": {
+      "key": "SC08",
+      "time": 90,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          7,
+          "D2",
+          null,
+          ""
+        ]
+      ],
+      "page": 5,
+      "pane": 0
+    }
+  },
+  {
+    "n": 30,
+    "file": "captures_rapport/07_Resultats_experimentaux/30_delai_resolution.png",
+    "hash": "25b8eead1ab058c98b5a41f63e3aac41ee426c04583e3047b41cbb6af27e12f5",
+    "state": {
+      "key": "SC08",
+      "time": 90,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          7,
+          "D2",
+          null,
+          ""
+        ]
+      ],
+      "page": 5,
+      "pane": 0
+    }
+  },
+  {
+    "n": 31,
+    "file": "captures_rapport/07_Resultats_experimentaux/31_taux_resolution_automatique.png",
+    "hash": "a3bb517544e2ae5060da19dec1ab4ace4e44b9cc007f510e4bf205182c787bd4",
+    "state": {
+      "key": "SC08",
+      "time": 90,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          7,
+          "D2",
+          null,
+          ""
+        ]
+      ],
+      "page": 5,
+      "pane": 0
+    }
+  },
+  {
+    "n": 32,
+    "file": "captures_rapport/07_Resultats_experimentaux/32_taux_escalade.png",
+    "hash": "d211b20f0b4a2d3206a74c736958ab12622397ce5e18b1fa3fc22b8a742498c9",
+    "state": {
+      "key": "SC08",
+      "time": 90,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          7,
+          "D2",
+          null,
+          ""
+        ]
+      ],
+      "page": 5,
+      "pane": 0
+    }
+  },
+  {
+    "n": 33,
+    "file": "captures_rapport/07_Resultats_experimentaux/33_analyse_sensibilite.png",
+    "hash": "1646789addc401a09560daa02668a97d95d08a8b3b1b0740245b1462e11e5bd8",
+    "state": {
+      "key": "SC08",
+      "time": 90,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          7,
+          "D2",
+          null,
+          ""
+        ]
+      ],
+      "page": 5,
+      "pane": 0
+    }
+  },
+  {
+    "n": 34,
+    "file": "captures_rapport/07_Resultats_experimentaux/34_resultats_statistiques.png",
+    "hash": "9fce6d7da1e412d1a35c50ca90556eaf6c1e9e7bc343fef7e843d39290a01790",
+    "state": {
+      "key": "SC08",
+      "time": 90,
+      "host": "A",
+      "inc": [
+        [
+          "DA",
+          7,
+          "D2",
+          null,
+          ""
+        ]
+      ],
+      "page": 5,
+      "pane": 0
+    }
+  }
+]
